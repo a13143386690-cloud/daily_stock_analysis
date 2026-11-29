@@ -1,10 +1,12 @@
 {
   "codes": [
-    "605058",
-    "603386",
-    "002036",
-    "002164"
+    "000001",
+    "601166",
+    "600036",
+    "601398"
   ],
-  "source": "Muse 市场雷达自选股（2026-11-24 万三精简至4只重点）",
-  "updated_at": "2026-11-24 22:52 CST"
+  "source": "auto-screening momentum_quality v1.1 / AUTO-WATCHLIST v1.0",
+  "updated_at": "2026-11-29 23:38 CST",
+  "run_number": "12",
+  "data_date": "2026-11-27"
 }
