@@ -1,12 +1,12 @@
 {
   "codes": [
-    "600036",
     "601398",
     "601318",
+    "601939",
     "603799"
   ],
   "source": "auto-screening momentum_quality v1.1 / AUTO-WATCHLIST v1.0",
-  "updated_at": "2026-11-30 17:53 CST",
-  "run_number": "13",
-  "data_date": "2026-11-30"
+  "updated_at": "2026-12-02 18:54 CST",
+  "run_number": "15",
+  "data_date": "2026-12-02"
 }
